@@ -208,6 +208,16 @@ mcmc_trace(all_surv_sampling_prec,regex_pars = "beta_0") #looks mostly good
 mcmc_trace(all_surv_sampling_prec,regex_pars = "beta_clim") #looks mostly good, 6,1 & 6,2 look a little weird
 mcmc_trace(all_surv_sampling_prec,regex_pars = "w_clim")
 
+
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[1,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[2,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[3,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[4,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[5,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[6,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[7,")
+mcmc_trace(all_surv_sampling_prec,regex_pars = "^w_clim\\[8,")
+
 ##posterior predictive check
 y_rep<-extract(all_surv_sampling_prec,pars="y_rep")
 ppc_dens_overlay(all_surv_dat_prec$y,y_rep$y_rep[1:500,]) #looks good
@@ -543,6 +553,15 @@ all_infl_sampling_prec<-readRDS("all_infl_sampling_prec.rds")
 mcmc_trace(all_infl_sampling_prec,regex_pars = "beta_0") #looks good
 mcmc_trace(all_infl_sampling_prec,regex_pars = "beta_clim") #looks good, 4,2 looks a little weird
 mcmc_trace(all_infl_sampling_prec,regex_pars = "w_clim")
+
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[1,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[2,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[3,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[4,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[5,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[6,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[7,")
+mcmc_trace(all_infl_sampling_prec,regex_pars = "^w_clim\\[8,")
 
 mcmc_trace(all_infl_sampling_prec,pars = "w_clim[5,2]")
 
